@@ -1,0 +1,51 @@
+$bk-red: #d62300;
+$bk-yellow: #f2a900;
+$bk-green: #006241;
+
+.upload-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background: linear-gradient(135deg, #fff8f0 0%, #ffe9d6 100%);
+}
+
+.upload-card {
+  padding: 2rem;
+  width: 500px;
+  background: white;
+  border-radius: 16px;
+  border: 2px solid $bk-yellow;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.upload-title {
+  text-align: center;
+  color: $bk-red;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+
+  mat-form-field {
+    width: 100%;
+  }
+
+  .btn-submit {
+    align-self: center;
+    background: $bk-green;
+    color: white;
+    font-weight: bold;
+    padding: 0.5rem 2rem;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+
+    &:hover {
+      background: darken($bk-green, 5%);
+    }
+  }
+}

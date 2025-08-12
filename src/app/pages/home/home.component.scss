@@ -1,0 +1,43 @@
+
+.home-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #fff8f0 0%, #ffe9d6 100%);
+  min-height: 80vh;
+}
+
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid lightsalmon;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+
+
+  img {
+    object-fit: contain;
+    height: 200px;
+    border: #f2a900;
+
+  }
+}
+
+.product-avatar {
+  background-image: url('https://material.angular.dev/assets/img/examples/shiba1.jpg');
+  background-size: cover;
+}
+
+.btn-order {
+  color: white;
+  font-weight: bold;
+  padding: 0.4rem 1.2rem;
+  border-radius: 8px;
+
+  &:hover {
+    background: aliceblue;
+  }
+}
